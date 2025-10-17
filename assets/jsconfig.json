@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0",
+    "baseUrl": "./",
+    "checkJs": true,
+    "target": "ES2020",
+    "noImplicitAny": false,
+    "noUncheckedIndexedAccess": true,
+    "strictNullChecks": true,
+    "types": ["./global.d.ts"],
+    "paths": {
+      "@theme/*": ["./*"]
+    }
+  },
+  "exclude": ["legsontheground-scripts.js"]
+}
